@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byteaura Digital Solution · Aduralere Oladimeji — GoHighLevel, Funnels & Automation</title>
+<link rel="icon" type="image/png" href="img/byteaura-mark.png">
+<meta name="description" content="Aduralere Oladimeji builds GoHighLevel systems, sales funnels and n8n automations that turn leads into booked calls and sales. Get a free funnel & automation audit.">
+<meta property="og:title" content="Aduralere Oladimeji — GoHighLevel, Funnels & Automation">
+<meta property="og:description" content="I build the systems that turn your leads into booked calls and sales. Get a free funnel & automation audit.">
+<meta property="og:image" content="img/byteaura-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Rajdhani:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0d1311;--bg2:#131b18;--panel:rgba(255,255,255,.035);--line:rgba(255,255,255,.09);
+  --text:#eef2ec;--muted:#9fb0a8;--green:#e8762f;--blue:#8fbfa9;--amber:#ffc65c;
+  --grad:linear-gradient(120deg,#ffa25a,#e26b24 60%,#c9531c);
+  --display:"Space Grotesk",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden}
+a{color:var(--green)}
+img,video{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.1}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.grad-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* background: dotted grid + glows */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(600px 400px at 85% -5%,rgba(130,176,156,.18),transparent 70%),
+    radial-gradient(500px 400px at 5% 30%,rgba(226,107,36,.10),transparent 70%),
+    radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/28px 28px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(13,19,17,.7);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;line-height:1}
+.logo img{width:38px;height:auto}
+.logo b{display:block;font:700 22px Rajdhani,var(--display);letter-spacing:.06em}
+.logo small{display:block;font:600 10.5px Rajdhani,var(--display);letter-spacing:.22em;color:var(--muted);text-transform:uppercase;margin-top:2px}
+.pill img{width:20px;height:auto}
+.brand-band{display:flex;align-items:center;justify-content:center;gap:28px;flex-wrap:wrap;text-align:left}
+.brand-band img{width:110px;height:auto}
+.brand-band b{display:block;font:700 clamp(28px,4vw,40px) Rajdhani,var(--display);letter-spacing:.05em;line-height:1}
+.brand-band span{display:block;font:600 14px Rajdhani,var(--display);letter-spacing:.3em;color:var(--green);text-transform:uppercase;margin-top:8px}
+nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--muted);text-decoration:none;font-size:15px;transition:color .2s}
+nav ul a:hover{color:var(--text)}
+
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#1f0d02;font-weight:600;padding:13px 24px;border-radius:12px;text-decoration:none;border:0;cursor:pointer;font:600 16px Inter,system-ui,sans-serif;box-shadow:0 8px 30px -8px rgba(226,107,36,.55);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 40px -10px rgba(226,107,36,.7)}
+.btn.ghost{background:var(--panel);color:var(--text);border:1px solid var(--line);box-shadow:none}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn:disabled{opacity:.6;cursor:wait;transform:none}
+
+section{padding:110px 0}
+.kicker{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;margin-bottom:14px}
+.kicker::before{content:"";width:18px;height:2px;background:var(--green);border-radius:2px}
+h2{font-size:clamp(30px,4vw,46px);margin:0 0 14px}
+h3{margin:0 0 8px;font-size:20px}
+.lead{color:var(--muted);font-size:18px;max-width:620px;margin:0}
+.head{margin-bottom:48px}
+.head.center{text-align:center}
+.head.center .lead{margin:0 auto}
+
+/* hero */
+.hero{padding:80px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:60px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-size:14px;color:var(--muted);margin-bottom:24px}
+.pill b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(226,107,36,.2);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(226,107,36,0)}}
+h1{font-size:clamp(40px,5.6vw,68px);margin:0 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.proof{display:flex;align-items:center;gap:14px;margin-top:34px;color:var(--muted);font-size:14px}
+.proof .stars{color:var(--amber);font-size:16px;letter-spacing:2px}
+
+.portrait{position:relative;max-width:440px;justify-self:end;width:100%}
+.portrait .frame{position:relative;border-radius:28px;padding:2px;background:linear-gradient(160deg,rgba(226,107,36,.7),rgba(130,176,156,.15) 50%,rgba(130,176,156,.6))}
+.portrait img{border-radius:26px;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;width:100%;filter:saturate(1.05) contrast(1.03)}
+.portrait::before{content:"";position:absolute;inset:10% -10%;background:radial-gradient(closest-side,rgba(226,107,36,.35),transparent);filter:blur(30px);z-index:-1}
+.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:rgba(19,27,24,.85);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:13.5px;box-shadow:0 20px 40px -15px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.float strong{display:block;font-size:15px;color:var(--text)}
+.float span{color:var(--muted)}
+.float .ic{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;flex:none}
+.f1{left:-56px;top:16%}.f1 .ic{background:rgba(226,107,36,.15);color:var(--green)}
+.f2{right:-36px;bottom:14%;animation-delay:-3s}.f2 .ic{background:rgba(255,198,92,.15);color:var(--amber)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+/* tool marquee */
+.marquee{border-block:1px solid var(--line);padding:22px 0;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.marquee div{display:flex;gap:48px;width:max-content;animation:scroll 32s linear infinite}
+.marquee span{font-family:var(--display);font-weight:600;font-size:20px;color:#5f7169;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.stat{background:var(--bg2);padding:34px 28px}
+.stat b{display:block;font-family:var(--display);font-size:46px;line-height:1;margin-bottom:12px}
+.stat span{color:var(--muted);font-size:14.5px}
+
+/* bento services */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:30px;overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(226,107,36,.4);transform:translateY(-3px)}
+.card p{color:var(--muted);margin:0}
+.card .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:20px;background:rgba(226,107,36,.1);color:var(--green);border:1px solid rgba(226,107,36,.25)}
+.card.blue .ic{background:rgba(130,176,156,.1);color:var(--blue);border-color:rgba(130,176,156,.3)}
+.card.amber .ic{background:rgba(255,198,92,.1);color:var(--amber);border-color:rgba(255,198,92,.3)}
+.span3{grid-column:span 3}.span2{grid-column:span 2}
+.card.feature{background:linear-gradient(140deg,rgba(226,107,36,.12),rgba(130,176,156,.06) 60%,transparent)}
+.card ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.card li{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s;position:relative}
+.steps::before{content:"";position:absolute;top:27px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--green),var(--blue));opacity:.35}
+.step{text-align:center;padding:0 10px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:var(--bg);border:2px solid var(--green);font:700 20px var(--display);color:var(--green)}
+.step p{color:var(--muted);margin:0;font-size:15px}
+
+/* work */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{font:500 14px Inter,sans-serif;color:var(--muted);background:var(--panel);border:1px solid var(--line);padding:8px 16px;border-radius:99px;cursor:pointer;transition:all .2s}
+.filters button[aria-pressed=true]{background:var(--text);color:var(--bg);border-color:var(--text)}
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work figure{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .3s,border-color .3s}
+.work figure:hover{transform:translateY(-4px);border-color:rgba(130,176,156,.45)}
+.work figure[hidden]{display:none}
+.work button{all:unset;cursor:zoom-in;display:block;width:100%;position:relative;overflow:hidden}
+.work button img{aspect-ratio:16/10;object-fit:cover;object-position:top left;width:100%;background:#fff;transition:transform .5s}
+.work figure:hover button img{transform:scale(1.04)}
+.work button::after{content:"View ↗";position:absolute;right:12px;bottom:12px;padding:5px 11px;border-radius:8px;background:rgba(13,19,17,.8);font-size:12.5px;color:var(--text);opacity:0;transition:opacity .3s}
+.work figure:hover button::after{opacity:1}
+.work figcaption{padding:20px 22px 24px}
+.work figcaption p{color:var(--muted);margin:0;font-size:15px}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--green);margin-bottom:8px}
+.tag.ads{color:var(--amber)}.tag.auto{color:var(--blue)}
+.more{text-align:center;margin-top:36px}
+
+/* videos */
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.videos figure{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.videos video{width:100%;aspect-ratio:16/9;background:#000;object-fit:contain}
+.videos figcaption{padding:18px 22px;font-family:var(--display);font-weight:600;font-size:18px}
+
+/* reviews */
+.quotes{columns:2;column-gap:20px}
+blockquote{break-inside:avoid;margin:0 0 20px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;font-size:16.5px}
+blockquote .stars{color:var(--amber);letter-spacing:3px;margin-bottom:12px}
+blockquote footer{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:14px;margin-top:18px}
+blockquote footer i{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;background:var(--grad);color:#1f0d02}
+.rating{display:flex;align-items:center;gap:18px;justify-content:center;margin-top:18px;color:var(--muted)}
+.rating b{font:700 34px var(--display);color:var(--text)}
+
+/* about */
+.about{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.about-img{border-radius:24px;overflow:hidden;border:1px solid var(--line);position:relative}
+.about-img img{aspect-ratio:1;object-fit:cover}
+.about-img figcaption{position:absolute;left:16px;bottom:16px;padding:10px 14px;border-radius:12px;background:rgba(13,19,17,.8);backdrop-filter:blur(8px);font-size:14px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.facts div{padding:18px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.facts small{display:block;color:var(--muted);font-size:13px}
+.facts strong{font-size:15px}
+
+/* audit */
+.audit-box{position:relative;border-radius:28px;padding:2px;background:linear-gradient(140deg,rgba(226,107,36,.6),rgba(130,176,156,.2),rgba(130,176,156,.6))}
+.audit{display:grid;grid-template-columns:1fr 1.15fr;gap:50px;background:linear-gradient(160deg,#1a241f,#0f1613);border-radius:26px;padding:56px}
+.checks{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px}
+.checks li{display:flex;gap:12px;color:var(--muted)}
+.checks li::before{content:"✓";flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:rgba(226,107,36,.15);color:var(--green);font-size:13px;font-weight:700}
+.checks strong{color:var(--text)}
+form{display:grid;gap:16px}
+label{font-size:14px;font-weight:500;display:grid;gap:7px;color:#cdd6e6}
+input,select,textarea{font:inherit;color:var(--text);background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;padding:12px 14px;width:100%;transition:border-color .2s,background .2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green);background:rgba(226,107,36,.05)}
+select option{background:var(--bg2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400;color:var(--muted)}
+.check input{width:auto;margin-top:5px;accent-color:var(--green)}
+.hp{position:absolute;left:-9999px}
+form .btn{justify-content:center;width:100%;padding:15px}
+#status{margin:0;font-weight:600}
+#status.ok{color:var(--green)}#status.err{color:#ff7a7a}
+
+/* faq */
+.faq{max-width:780px;margin:0 auto}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+summary{cursor:pointer;font:600 18px var(--display);list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";color:var(--green);font-size:24px;line-height:1;transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin:12px 0 0}
+
+footer.site{padding:44px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer.site .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+footer.site nav{all:unset;display:flex;gap:20px}
+footer.site a{color:var(--muted);text-decoration:none}
+footer.site a:hover{color:var(--text)}
+
+dialog{border:0;padding:0;background:transparent;max-width:95vw}
+dialog::backdrop{background:rgba(0,0,0,.88);backdrop-filter:blur(4px)}
+dialog img{max-height:88vh;border-radius:12px}
+
+/* reveal on scroll */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .reveal{opacity:1;transform:none}
+}
+
+@media (max-width:960px){
+  nav ul{display:none}
+  .hero .wrap,.about,.audit,.videos{grid-template-columns:1fr}
+  .portrait{justify-self:center;max-width:360px}
+  .f1{left:-10px}.f2{right:-10px}
+  .stats{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr}.span3,.span2{grid-column:auto}
+  .steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps::before{display:none}
+  .work{grid-template-columns:1fr 1fr}
+  .quotes{columns:1}
+  .audit{padding:32px 22px}
+  section{padding:80px 0}
+}
+@media (max-width:600px){
+  .work,.row,.facts{grid-template-columns:1fr}
+  .stat b{font-size:38px}
+  .float{display:none}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top" aria-label="Byteaura Digital Solution, home"><img src="img/byteaura-mark.png" alt="" width="225" height="218"><span><b>BYTEAURA</b><small>Digital Solution</small></span></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#about">About</a></li></ul>
+  <a class="btn small" href="#audit">Free audit →</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="pill"><img src="img/byteaura-mark.png" alt="" width="225" height="218">Aduralere Oladimeji · Founder, Byteaura Digital Solution</div>
+    <h1>I turn your leads into <span class="grad-text">booked calls and sales</span>, automatically.</h1>
+    <p class="lead">I'm Aduralere, a GoHighLevel, sales funnel and automation specialist with 4 years of experience. Through Byteaura I build the CRM, funnels and follow-up that real estate, finance, legal, health and service businesses run on, so no lead slips through the cracks.</p>
+    <div class="cta"><a class="btn" href="#audit">Get your free audit →</a><a class="btn ghost" href="#work">See my work</a></div>
+    <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span>Rated by clients in the US, Europe & beyond on Fiverr</span></div>
+  </div>
+  <div class="portrait">
+    <div class="frame"><img src="img/photo.jpg" alt="Aduralere Oladimeji" width="800" height="800"></div>
+    <div class="float f1"><div class="ic" aria-hidden="true">⚡</div><div><strong>New lead → booked</strong><span>AI follow-up, 24/7</span></div></div>
+    <div class="float f2"><div class="ic" aria-hidden="true">↑</div><div><strong>~78% more sales</strong><span>after first GHL build</span></div></div>
+  </div>
+</div></header>
+
+<div class="marquee" aria-label="Tools I use"><div>
+  <span>GoHighLevel</span><span>n8n</span><span>Zapier</span><span>Make</span><span>ClickFunnels</span><span>Kajabi</span><span>Meta Ads</span><span>Google Ads</span><span>Shopify</span><span>WordPress</span><span>Twilio / A2P</span><span>Stripe</span>
+  <span aria-hidden="true">GoHighLevel</span><span aria-hidden="true">n8n</span><span aria-hidden="true">Zapier</span><span aria-hidden="true">Make</span><span aria-hidden="true">ClickFunnels</span><span aria-hidden="true">Kajabi</span><span aria-hidden="true">Meta Ads</span><span aria-hidden="true">Google Ads</span><span aria-hidden="true">Shopify</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">Twilio / A2P</span><span aria-hidden="true">Stripe</span>
+</div></div>
+
+<section aria-label="Results"><div class="wrap">
+  <div class="brand-band reveal" style="margin-bottom:56px"><img src="img/byteaura-mark.png" alt="Byteaura Digital Solution logo" width="225" height="218"><div><b>BYTEAURA DIGITAL SOLUTION</b><span>All in one digital solutions</span></div></div>
+  <div class="stats reveal">
+    <div class="stat"><b class="grad-text" data-count="78" data-prefix="~" data-suffix="%">~78%</b><span>more sales for a mobile auto detailing company after its first GoHighLevel booking system (client-reported)</span></div>
+    <div class="stat"><b class="grad-text" data-count="31" data-suffix="%">31%</b><span>less manual, repetitive work for a client team through automation</span></div>
+    <div class="stat"><b class="grad-text" data-count="29.1" data-prefix="$" data-suffix="K">$29.1K</b><span>tracked conversion value from $4.5K of Google Performance Max spend</span></div>
+    <div class="stat"><b class="grad-text" data-count="312">312</b><span>Shopify purchases from Meta Ads at ~$8.20 per purchase</span></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="head reveal"><div class="kicker">What I do</div><h2>Everything between the ad click and the sale</h2><p class="lead">Ads, landing pages, CRM, follow-up and booking only make money when they work together. I build and connect all of it.</p></div>
+  <div class="bento">
+    <div class="card feature span3 reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
+      <h3>GoHighLevel builds</h3><p>Complete sub-account setups your team can actually run: pipelines, calendars, forms, workflows, memberships and courses.</p>
+      <ul><li>Pipelines</li><li>Calendars</li><li>Workflows</li><li>Memberships</li><li>Conversation AI</li></ul>
+    </div>
+    <div class="card blue span3 reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7.5l3.5 8.5M17 7.5L13.5 16M7.5 6h9"/></svg></div>
+      <h3>Workflow automation</h3><p>n8n, Zapier and Make automations that move leads between forms, sheets, CRMs and inboxes, and cut out hours of copy-paste.</p>
+      <ul><li>n8n</li><li>Zapier</li><li>Make</li><li>Webhooks & APIs</li></ul>
+    </div>
+    <div class="card span2 reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div>
+      <h3>Sales funnels</h3><p>Lead magnet, appointment, webinar and VSL funnels, tested on mobile before launch.</p>
+    </div>
+    <div class="card blue span2 reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+      <h3>AI follow-up & booking</h3><p>Bots that reply to new leads in seconds, book the call and send SMS and email reminders.</p>
+    </div>
+    <div class="card amber span2 reveal">
+      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+      <h3>Meta & Google Ads</h3><p>Campaigns plus Pixel, Conversions API and UTM tracking, so you know what each sale costs.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="head center reveal"><div class="kicker">How I work</div><h2>From messy to automated in four steps</h2></div>
+  <div class="steps reveal">
+    <div class="step"><h3>Audit</h3><p>I review your funnel, CRM and follow-up and find where leads leak.</p></div>
+    <div class="step"><h3>Map</h3><p>We agree on the customer journey, from first click to closed sale.</p></div>
+    <div class="step"><h3>Build</h3><p>I build the funnels, workflows and automations, and test every link and form.</p></div>
+    <div class="step"><h3>Launch & improve</h3><p>We go live, I document everything, and we tune it with real data.</p></div>
+  </div>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <div class="head reveal"><div class="kicker">Selected work</div><h2>Real builds from client accounts</h2><p class="lead">Click any project to see the full screenshot.</p></div>
+  <div class="filters" role="group" aria-label="Filter projects">
+    <button aria-pressed="true" data-filter="all">All</button><button aria-pressed="false" data-filter="ghl">GoHighLevel</button><button aria-pressed="false" data-filter="auto">Automation</button><button aria-pressed="false" data-filter="ads">Ads</button>
+  </div>
+  <div class="work">
+    <figure class="reveal" data-cat="ghl auto"><button data-full="img/ghl-automation.jpg"><img src="img/ghl-automation.jpg" alt="GoHighLevel AI appointment booking bot workflow" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel · AI</span><h3>AI appointment booking bot</h3><p>An AI bot replies to leads, books the appointment and confirms by SMS, with a fallback if the lead goes quiet.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ghl auto"><button data-full="img/automation-simple-automation-02.jpg"><img src="img/automation-simple-automation-02.jpg" alt="GoHighLevel workflow: form submission to Google Sheet to email" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel · Workflow</span><h3>Lead capture → Sheet → Email</h3><p>New form leads are logged to Google Sheets, tagged in the CRM and followed up by email automatically.</p></figcaption></figure>
+    <figure class="reveal" data-cat="auto"><button data-full="img/n8n-workflow.webp"><img src="img/n8n-workflow.webp" alt="n8n automation workflow" loading="lazy"></button>
+      <figcaption><span class="tag auto">n8n</span><h3>Custom n8n automation</h3><p>n8n workflows connecting forms, CRMs, sheets and email through webhooks and APIs.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ghl"><button data-full="img/automation.jpg"><img src="img/automation.jpg" alt="GoHighLevel inbound call and follow-up email workflows" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel</span><h3>Inbound call & follow-up</h3><p>Every inbound call and form submission triggers the right follow-up, so no lead is forgotten.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ghl"><button data-full="img/appointment-booking.jpg"><img src="img/appointment-booking.jpg" alt="GoHighLevel appointment booking trigger links" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel</span><h3>Online booking system</h3><p>Booking links and triggers for home-service and office-service appointments.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ghl auto"><button data-full="img/jooct-workflow.jpg"><img src="img/jooct-workflow.jpg" alt="Application submission email and SMS workflow" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel · Workflow</span><h3>Application follow-up sequence</h3><p>Email and SMS steps with waits and if/else branches after an application is submitted.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ads"><button data-full="img/meta-ads-1.jpg"><img src="img/meta-ads-1.jpg" alt="Meta Ads Manager campaigns for a Shopify store" loading="lazy"></button>
+      <figcaption><span class="tag ads">Meta Ads</span><h3>Meta Ads for e-commerce</h3><p>ABO/CBO campaigns for a Shopify store: 312 purchases at ~$8.20 each.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ads"><button data-full="img/meta-ads-shp.jpg"><img src="img/meta-ads-shp.jpg" alt="Shopify business performance summary" loading="lazy"></button>
+      <figcaption><span class="tag ads">Shopify · Tracking</span><h3>Revenue tracking</h3><p>Sales tracked from ad campaign through to the store.</p></figcaption></figure>
+    <figure class="reveal" data-cat="ghl"><button data-full="img/a2p-approved.jpg"><img src="img/a2p-approved.jpg" alt="Approved A2P campaign in GoHighLevel" loading="lazy"></button>
+      <figcaption><span class="tag">GoHighLevel · SMS</span><h3>A2P 10DLC approved</h3><p>Brand and campaign registrations approved so client texts get delivered.</p></figcaption></figure>
+  </div>
+  <div class="more"><a class="btn ghost" href="https://www.behance.net/aduraleoladime/projects" target="_blank" rel="noopener">More projects on Behance ↗</a></div>
+</div></section>
+
+<section aria-labelledby="vid"><div class="wrap">
+  <div class="head reveal"><div class="kicker">In action</div><h2 id="vid">See it working</h2></div>
+  <div class="videos">
+    <figure class="reveal"><video controls preload="metadata" src="video/ai-agent-call.mp4#t=1"></video><figcaption>AI voice agent handling a live call</figcaption></figure>
+    <figure class="reveal"><video controls preload="metadata" src="video/video-sales.mp4#t=1"></video><figcaption>Video sales results</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="head center reveal"><div class="kicker">Client reviews</div><h2>What clients say</h2>
+    <div class="rating"><b>4.75</b><span class="stars" style="color:var(--amber)">★★★★★</span><span>from 4 Fiverr reviews</span></div></div>
+  <div class="quotes">
+    <blockquote class="reveal"><div class="stars" aria-label="5 stars">★★★★★</div>Excellent work! He quickly fixed the issues with my website homepage and n8n automations, improved the UI, and communicated clearly throughout the project. Delivered on time and exceeded expectations.<footer><i>J</i>Fiverr client · United States</footer></blockquote>
+    <blockquote class="reveal"><div class="stars" aria-label="5 stars">★★★★★</div>It was a great experience working with Adura. He demonstrated strong expertise, understood the project requirements clearly, and delivered quality work that met my expectations.<footer><i>C</i>Fiverr client · United States</footer></blockquote>
+    <blockquote class="reveal"><div class="stars" aria-label="5 stars">★★★★★</div>The process went super smoothly, and I can definitely recommend Adura to others. I'll very likely work with him again in the future.<footer><i>E</i>Fiverr client · Denmark</footer></blockquote>
+    <blockquote class="reveal"><div class="stars" aria-label="4 stars">★★★★☆</div>Thanks to Adura for his work on my SaaS site. I especially appreciated his listening, his patience with my many rounds of feedback, and the work to make the site more structured and pleasant to use. <em>(translated from French)</em><footer><i>M</i>Fiverr client · Réunion</footer></blockquote>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <figure class="about-img reveal" style="margin:0"><img src="img/photo.jpg" alt="Aduralere Oladimeji" loading="lazy"><figcaption>📍 Ondo State, Nigeria · working worldwide</figcaption></figure>
+  <div class="reveal">
+    <div class="kicker">About me</div>
+    <h2>Hi, I'm Aduralere</h2>
+    <p class="lead">I'm the founder of <strong style="color:var(--text)">Byteaura Digital Solution</strong>, an all-in-one digital studio for funnels, CRM and automation. I have a Computer Science degree and 4 years of remote work with businesses in the US, Europe and Africa.</p>
+    <p class="lead" style="margin-top:14px">I own projects end to end: I research your offer, build the funnel and workflows, test every link and form, and document it all so your team can run it without me.</p>
+    <div class="facts">
+      <div><small>Education</small><strong>BSc Computer Science, Adekunle Ajasin University</strong></div>
+      <div><small>Training</small><strong>GoHighLevel Expert Certification (course by Owen Rensland)</strong></div>
+      <div><small>In progress</small><strong>n8n Automation & Meta Digital Marketing Associate</strong></div>
+      <div><small>Languages</small><strong>English, Yoruba, French, Spanish, Arabic</strong></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="audit"><div class="wrap">
+  <div class="audit-box reveal"><div class="audit">
+    <div>
+      <div class="kicker">Free audit</div>
+      <h2>Find out where your funnel is <span class="grad-text">leaking leads</span></h2>
+      <p class="lead">Tell me about your business. I'll review your funnel, CRM and follow-up and send you a personal video with what to fix first.</p>
+      <ul class="checks">
+        <li><span><strong>Funnel & landing page review:</strong> speed, mobile, copy and conversion blockers</span></li>
+        <li><span><strong>CRM & follow-up check:</strong> how fast leads get a reply and what falls through</span></li>
+        <li><span><strong>Automation opportunities:</strong> manual work you can stop doing</span></li>
+        <li><span><strong>Video report within 48 hours:</strong> free, with no obligation</span></li>
+      </ul>
+    </div>
+    <form id="auditForm" action="https://formspree.io/f/mdeznpay" method="POST">
+      <input type="hidden" name="_subject" value="New free audit request (Byteaura website)">
+      <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="row">
+        <label>Your name *<input name="name" required autocomplete="name"></label>
+        <label>Email *<input type="email" name="email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>Website or funnel URL *<input type="url" name="website" required placeholder="https://"></label>
+        <label>WhatsApp / phone (optional)<input type="tel" name="phone" autocomplete="tel"></label>
+      </div>
+      <div class="row">
+        <label>Type of business *<select name="business_type" required>
+          <option value="">Choose one</option><option>Real estate</option><option>Coaching / consulting</option><option>Health / chiropractic</option><option>Legal</option><option>Home services</option><option>E-commerce</option><option>Agency</option><option>Other</option>
+        </select></label>
+        <label>What do you use now?<select name="current_tools">
+          <option value="">Choose one</option><option>GoHighLevel</option><option>ClickFunnels</option><option>Kajabi</option><option>WordPress / Shopify</option><option>Nothing yet</option><option>Other</option>
+        </select></label>
+      </div>
+      <label>What's your biggest challenge right now? *<textarea name="challenge" rows="4" required placeholder="e.g. leads don't book calls, follow-up is manual, ads aren't converting"></textarea></label>
+      <label class="check"><input type="checkbox" name="consent" value="yes" required> I agree to be contacted by email about my audit. My details are only used for this.</label>
+      <button class="btn" type="submit">Send my free audit request →</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </div></div>
+</div></section>
+
+<section aria-labelledby="faq" style="padding-top:0"><div class="wrap">
+  <div class="head center reveal"><div class="kicker">FAQ</div><h2 id="faq">Questions people ask</h2></div>
+  <div class="faq">
+    <details><summary>Is the audit really free?</summary><p>Yes. You get a personal video review of your funnel and follow-up with no obligation. If you want help fixing what I find, we can talk about it, but there's no pressure.</p></details>
+    <details><summary>Do I need to already use GoHighLevel?</summary><p>No. I work with GoHighLevel, ClickFunnels, Kajabi, WordPress and Shopify, and I can help you move to GoHighLevel if it's a better fit.</p></details>
+    <details><summary>How do we work together if I'm in another country?</summary><p>All my work is remote. I've worked with clients in the US, Europe and Africa over email, video calls and WhatsApp, and I adjust to your time zone for meetings.</p></details>
+  </div>
+</div></section>
+
+<footer class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Byteaura Digital Solution, back to top"><img src="img/byteaura-mark.png" alt="" width="225" height="218"><span><b>BYTEAURA</b><small>All in one digital solutions</small></span></a>
+  <span>© <span id="yr"></span> Byteaura Digital Solution · Aduralere Oladimeji · <a href="mailto:oaduralere@gmail.com">oaduralere@gmail.com</a></span>
+  <nav aria-label="Social links"><a href="https://www.linkedin.com/in/aduralere-oladimeji-87a999289/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.upwork.com/freelancers/aduralereo2" target="_blank" rel="noopener">Upwork</a><a href="https://www.behance.net/aduraleoladime/projects" target="_blank" rel="noopener">Behance</a></nav>
+</div></footer>
+
+<dialog id="lightbox" aria-label="Screenshot"><img alt=""></dialog>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// count-up stats (final text is already in the HTML, so it's correct even without JS)
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const cio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting || reduce) return;
+  cio.unobserve(e.target);
+  e.target.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, dec = String(end).includes('.') ? 1 : 0, p = el.dataset.prefix || '', s = el.dataset.suffix || '', t0 = performance.now();
+    const tick = t => { const k = Math.min((t - t0) / 1400, 1), v = end * (1 - Math.pow(1 - k, 3)); el.textContent = p + v.toFixed(dec) + s; if (k < 1) requestAnimationFrame(tick); };
+    requestAnimationFrame(tick);
+  });
+}), { threshold: .4 });
+document.querySelectorAll('.stats').forEach(el => cio.observe(el));
+
+// project filters
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const f = b.dataset.filter;
+  document.querySelectorAll('.work figure').forEach(fig => fig.hidden = f !== 'all' && !fig.dataset.cat.split(' ').includes(f));
+}));
+
+// lightbox
+const lb = document.getElementById('lightbox');
+document.querySelectorAll('[data-full]').forEach(b => b.addEventListener('click', () => {
+  const img = lb.querySelector('img'); img.src = b.dataset.full; img.alt = b.querySelector('img').alt; lb.showModal();
+}));
+lb.addEventListener('click', () => lb.close());
+
+// audit form -> Formspree
+const form = document.getElementById('auditForm'), status = document.getElementById('status');
+form.addEventListener('submit', async e => {
+  e.preventDefault();
+  const btn = form.querySelector('button[type=submit]');
+  btn.disabled = true; status.className = ''; status.textContent = 'Sending…';
+  try {
+    const r = await fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+    if (!r.ok) throw new Error();
+    form.reset();
+    status.className = 'ok'; status.textContent = "Thanks! I've got your request. Your audit video arrives within 48 hours.";
+  } catch {
+    // keep what they typed so nothing is lost
+    status.className = 'err'; status.textContent = 'Something went wrong. Please try again or email oaduralere@gmail.com.';
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
