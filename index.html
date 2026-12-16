@@ -69,17 +69,18 @@ h3{margin:0 0 8px;font-size:20px}
 
 /* hero */
 .hero{padding:80px 0 60px}
-.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+.hero .wrap{display:grid;grid-template-columns:.82fr 1.3fr;gap:44px;align-items:center;max-width:1440px}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:6px 14px 6px 8px;border:1px solid var(--line);border-radius:99px;background:var(--panel);font-size:14px;color:var(--muted);margin-bottom:24px}
 .pill b{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(226,107,36,.2);animation:pulse 2s infinite}
 @keyframes pulse{50%{box-shadow:0 0 0 8px rgba(226,107,36,0)}}
-h1{font-size:clamp(40px,5.6vw,68px);margin:0 0 22px}
+h1{font-size:clamp(40px,4.8vw,66px);margin:0 0 22px}
 .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .proof{display:flex;align-items:center;gap:14px;margin-top:34px;color:var(--muted);font-size:14px}
 .proof .stars{color:var(--amber);font-size:16px;letter-spacing:2px}
 
 /* laptop mockup with the workflow video */
-.device{position:relative;width:100%;max-width:640px;justify-self:end;padding:0 4%}
+.device{position:relative;width:100%;max-width:860px;justify-self:end;padding:0 4%}
+.device .proof{justify-content:center;margin-top:30px}
 .device::before{content:"";position:absolute;inset:0 -6% -10%;background:radial-gradient(closest-side,rgba(226,107,36,.3),transparent);filter:blur(30px);z-index:-1}
 .lid{position:relative;background:#0a0c0b;border:2px solid #4e5652;border-radius:18px 18px 6px 6px;padding:4.2% 2.6% 2.6%;box-shadow:0 30px 60px -25px rgba(0,0,0,.8)}
 .cam{position:absolute;top:1.6%;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#2a302d}
@@ -89,7 +90,7 @@ h1{font-size:clamp(40px,5.6vw,68px);margin:0 0 22px}
 .base::before{content:"";position:absolute;top:0;left:50%;width:16%;height:6px;transform:translateX(-50%);background:#3a413d;border-radius:0 0 6px 6px}
 .vtoggle{position:absolute;left:10px;bottom:10px;width:30px;height:30px;border-radius:8px;border:1px solid var(--line);background:rgba(13,19,17,.7);color:var(--text);font-size:11px;cursor:pointer;opacity:0;transition:opacity .2s}
 .screen:hover .vtoggle,.vtoggle:focus-visible{opacity:1}
-.device .f1{left:-18px;top:-26px}.device .f2{right:-14px;bottom:4%}
+.device .f1{left:-18px;top:-26px}.device .f2{left:-34px;right:auto;bottom:22%}
 .float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:rgba(19,27,24,.85);backdrop-filter:blur(10px);border:1px solid var(--line);font-size:13.5px;box-shadow:0 20px 40px -15px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
 .float strong{display:block;font-size:15px;color:var(--text)}
 .float span{color:var(--muted)}
@@ -268,7 +269,7 @@ dialog img{max-height:88vh;border-radius:12px}
   .hero .wrap,.about,.audit,.videos{grid-template-columns:1fr}
   .sys{grid-template-columns:1fr;padding:26px;gap:28px}.sys.flip .sys-copy{order:0}.probs{grid-template-columns:1fr 1fr}
   .device{justify-self:center;max-width:620px}
-  .f1{left:-10px}.f2{right:-10px}
+  .f1{left:-10px}.f2{right:-10px}.device .f2{left:-10px}
   .stats{grid-template-columns:1fr 1fr}
   .bento{grid-template-columns:1fr}.span3,.span2{grid-column:auto}
   .steps{grid-template-columns:1fr 1fr;row-gap:36px}.steps::before{display:none}
@@ -299,7 +300,6 @@ dialog img{max-height:88vh;border-radius:12px}
     <h1>You could build it yourself. <span class="grad-text">But when?</span></h1>
     <p class="lead">AI can help you make a funnel in an afternoon. Getting your leads, follow-ups, chats, bookings and reviews to run together every day is a much bigger job, and you already have a business to run. <strong style="color:var(--text)">So I build the system for you:</strong> AI agents and automations for busy business owners and agencies.</p>
     <div class="cta"><a class="btn" href="#audit">Get your free audit →</a><a class="btn ghost" href="#systems">See systems I've built</a></div>
-    <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span>Rated by clients in the US, Europe & beyond on Fiverr</span></div>
   </div>
   <div class="device">
     <div class="lid"><i class="cam"></i>
@@ -309,6 +309,7 @@ dialog img{max-height:88vh;border-radius:12px}
       </div>
     </div>
     <div class="base"></div>
+    <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span>Rated by clients in the US, Europe & beyond on Fiverr</span></div>
     <div class="float f1"><div class="ic" aria-hidden="true">⚡</div><div><strong>AI agent replied</strong><span>by email, text & phone, 24/7</span></div></div>
     <div class="float f2"><div class="ic" aria-hidden="true">↩</div><div><strong>Missed call → text back</strong><span>before they ring someone else</span></div></div>
   </div>
