@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Byteaura Digital Solution · Aduralere Oladimeji — GoHighLevel, Funnels & Automation</title>
+<title>Byteaura Digital Solution · Adura Oladimeji — AI Systems, AI Agents & Automation</title>
 <link rel="icon" type="image/png" href="img/byteaura-mark.png">
-<meta name="description" content="Aduralere Oladimeji builds GoHighLevel systems, sales funnels and n8n automations that turn leads into booked calls and sales. Get a free funnel & automation audit.">
-<meta property="og:title" content="Aduralere Oladimeji — GoHighLevel, Funnels & Automation">
-<meta property="og:description" content="I build the systems that turn your leads into booked calls and sales. Get a free funnel & automation audit.">
+<meta name="description" content="Adura (Aduralere Oladimeji) builds AI systems, AI agents and automations for busy business owners and agencies: lead finding, follow-up, AI chat, bookings and reviews. Get a free audit.">
+<meta property="og:title" content="Adura Oladimeji — I build AI systems for your business">
+<meta property="og:description" content="You could build it yourself. But when? I build the AI systems that run your leads, follow-up, chats, bookings and reviews. Get a free audit.">
 <meta property="og:image" content="img/byteaura-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -123,6 +123,49 @@ h1{font-size:clamp(40px,5.6vw,68px);margin:0 0 22px}
 .card ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
 .card li{font-size:13px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
 
+/* problems -> systems */
+.probs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.prob{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:28px;transition:border-color .3s,transform .3s}
+.prob:hover{border-color:rgba(226,107,36,.4);transform:translateY(-3px)}
+.prob .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;margin-bottom:18px;background:rgba(226,107,36,.1);color:var(--green);border:1px solid rgba(226,107,36,.25)}
+.prob .q{display:block;font-size:14px;color:var(--amber);font-weight:600;margin-bottom:6px}
+.prob h3{margin:0 0 8px}.prob p{color:var(--muted);margin:0;font-size:15px}
+/* systems built */
+.sys{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center;padding:40px;border-radius:26px;border:1px solid var(--line);background:linear-gradient(150deg,rgba(226,107,36,.08),rgba(130,176,156,.04) 55%,transparent);margin-bottom:26px}
+.sys.flip .sys-copy{order:2}
+.sys h3{font-size:clamp(22px,2.4vw,28px);margin:6px 0 14px;line-height:1.2}
+.sys-copy>p{color:var(--muted);margin:0}
+.sys-points{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:9px}
+.sys-points li{position:relative;padding-left:26px;font-size:15px}
+.sys-points li::before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
+.chips{list-style:none;padding:0;margin:20px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{font-size:13px;padding:4px 11px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.win{background:#0a0f0d;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.win-bar{display:flex;align-items:center;gap:6px;padding:11px 14px;border-bottom:1px solid var(--line);background:var(--bg2)}
+.win-bar i{width:9px;height:9px;border-radius:50%;background:#3a433f}.win-bar i:first-child{background:var(--green)}
+.win-bar span{margin-left:8px;font-size:12.5px;color:var(--muted)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;padding:16px 16px 4px}
+.flow span{font-size:11.5px;padding:4px 9px;border-radius:7px;background:rgba(130,176,156,.08);border:1px solid rgba(130,176,156,.2);color:var(--blue)}
+.flow span:not(:last-child)::after{content:" →";color:#5f7169}
+.flow .hot{background:rgba(226,107,36,.12);border-color:rgba(226,107,36,.35);color:var(--green)}
+.funnel{padding:14px 16px;display:grid;gap:8px}
+.funnel div{width:var(--w);min-width:200px;display:flex;align-items:baseline;gap:10px;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,rgba(226,107,36,.22),rgba(226,107,36,.06))}
+.funnel b{font:700 22px var(--display)}.funnel span{font-size:13px;color:var(--muted)}
+.funnel .win-row{background:var(--grad)}.funnel .win-row b,.funnel .win-row span{color:#1f0d02}
+.mini{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.mini div{padding:14px 16px}.mini div+div{border-left:1px solid var(--line)}
+.mini b{display:block;font:700 20px var(--display)}.mini span{font-size:12px;color:var(--muted)}
+.chans{display:flex;gap:6px;padding:14px 16px 4px}
+.chans span{font-size:12px;padding:4px 10px;border-radius:99px;border:1px solid var(--line);color:var(--muted)}
+.chans .on{border-color:rgba(226,107,36,.5);color:var(--text)}
+.msg{max-width:82%;margin:10px 16px;padding:10px 14px;border-radius:14px;font-size:14px;line-height:1.45}
+.msg.them{background:var(--bg2);border:1px solid var(--line);border-bottom-left-radius:4px}
+.msg.me{margin-left:auto;background:rgba(226,107,36,.14);border:1px solid rgba(226,107,36,.3);border-bottom-right-radius:4px}
+.msg small{display:block;font-size:11px;color:var(--green);font-weight:600;margin-bottom:2px}
+.chat .note{font-size:11.5px;color:#6f8079;margin:6px 16px 14px;text-align:center}
+.keep{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:26px 32px;border-radius:20px;border:1px dashed rgba(226,107,36,.4)}
+.keep p{margin:0;font-size:18px;color:var(--muted)}.keep strong{color:var(--text)}
+
 /* process */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s;position:relative}
 .steps::before{content:"";position:absolute;top:27px;left:12%;right:12%;height:2px;background:linear-gradient(90deg,var(--green),var(--blue));opacity:.35}
@@ -223,6 +266,7 @@ dialog img{max-height:88vh;border-radius:12px}
 @media (max-width:960px){
   nav ul{display:none}
   .hero .wrap,.about,.audit,.videos{grid-template-columns:1fr}
+  .sys{grid-template-columns:1fr;padding:26px;gap:28px}.sys.flip .sys-copy{order:0}.probs{grid-template-columns:1fr 1fr}
   .device{justify-self:center;max-width:620px}
   .f1{left:-10px}.f2{right:-10px}
   .stats{grid-template-columns:1fr 1fr}
@@ -235,6 +279,7 @@ dialog img{max-height:88vh;border-radius:12px}
 }
 @media (max-width:600px){
   .work,.row,.facts{grid-template-columns:1fr}
+  .probs,.mini{grid-template-columns:1fr}.mini div+div{border-left:0;border-top:1px solid var(--line)}.funnel div{min-width:0;width:100%}
   .stat b{font-size:38px}
   .float{display:none}
 }
@@ -244,16 +289,16 @@ dialog img{max-height:88vh;border-radius:12px}
 
 <nav><div class="wrap">
   <a class="logo" href="#top" aria-label="Byteaura Digital Solution, home"><img src="img/byteaura-mark.png" alt="" width="225" height="218"><span><b>BYTEAURA</b><small>Digital Solution</small></span></a>
-  <ul><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#about">About</a></li></ul>
+  <ul><li><a href="#services">Services</a></li><li><a href="#systems">Systems</a></li><li><a href="#process">Process</a></li><li><a href="#work">Work</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#about">About</a></li></ul>
   <a class="btn small" href="#audit">Free audit →</a>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
   <div>
-    <div class="pill"><img src="img/byteaura-mark.png" alt="" width="225" height="218">Aduralere Oladimeji · Founder, Byteaura Digital Solution</div>
-    <h1>I turn your leads into <span class="grad-text">booked calls and sales</span>, automatically.</h1>
-    <p class="lead">I'm Aduralere, a GoHighLevel, sales funnel and automation specialist with 4 years of experience. Through Byteaura I build the CRM, funnels and follow-up that real estate, finance, legal, health and service businesses run on, so no lead slips through the cracks.</p>
-    <div class="cta"><a class="btn" href="#audit">Get your free audit →</a><a class="btn ghost" href="#work">See my work</a></div>
+    <div class="pill"><img src="img/byteaura-mark.png" alt="" width="225" height="218">Adura Oladimeji · AI systems builder, Byteaura Digital Solution</div>
+    <h1>You could build it yourself. <span class="grad-text">But when?</span></h1>
+    <p class="lead">AI can help you make a funnel in an afternoon. Getting your leads, follow-ups, chats, bookings and reviews to run together every day is a much bigger job, and you already have a business to run. <strong style="color:var(--text)">So I build the system for you:</strong> AI agents and automations for busy business owners and agencies.</p>
+    <div class="cta"><a class="btn" href="#audit">Get your free audit →</a><a class="btn ghost" href="#systems">See systems I've built</a></div>
     <div class="proof"><span class="stars" aria-hidden="true">★★★★★</span><span>Rated by clients in the US, Europe & beyond on Fiverr</span></div>
   </div>
   <div class="device">
@@ -264,14 +309,14 @@ dialog img{max-height:88vh;border-radius:12px}
       </div>
     </div>
     <div class="base"></div>
-    <div class="float f1"><div class="ic" aria-hidden="true">⚡</div><div><strong>New lead → booked</strong><span>AI follow-up, 24/7</span></div></div>
-    <div class="float f2"><div class="ic" aria-hidden="true">↑</div><div><strong>~78% more sales</strong><span>after first GHL build</span></div></div>
+    <div class="float f1"><div class="ic" aria-hidden="true">⚡</div><div><strong>AI agent replied</strong><span>by email, text & phone, 24/7</span></div></div>
+    <div class="float f2"><div class="ic" aria-hidden="true">↩</div><div><strong>Missed call → text back</strong><span>before they ring someone else</span></div></div>
   </div>
 </div></header>
 
 <div class="marquee" aria-label="Tools I use"><div>
-  <span>GoHighLevel</span><span>n8n</span><span>Zapier</span><span>Make</span><span>ClickFunnels</span><span>Kajabi</span><span>Meta Ads</span><span>Google Ads</span><span>Shopify</span><span>WordPress</span><span>Twilio / A2P</span><span>Stripe</span>
-  <span aria-hidden="true">GoHighLevel</span><span aria-hidden="true">n8n</span><span aria-hidden="true">Zapier</span><span aria-hidden="true">Make</span><span aria-hidden="true">ClickFunnels</span><span aria-hidden="true">Kajabi</span><span aria-hidden="true">Meta Ads</span><span aria-hidden="true">Google Ads</span><span aria-hidden="true">Shopify</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">Twilio / A2P</span><span aria-hidden="true">Stripe</span>
+  <span>AI agents</span><span>Claude &amp; OpenAI</span><span>Python</span><span>GoHighLevel</span><span>n8n</span><span>Zapier</span><span>Make</span><span>ClickFunnels</span><span>Kajabi</span><span>Meta Ads</span><span>Google Ads</span><span>Shopify</span><span>WordPress</span><span>Twilio / A2P</span><span>Stripe</span>
+  <span aria-hidden="true">AI agents</span><span aria-hidden="true">Claude &amp; OpenAI</span><span aria-hidden="true">Python</span><span aria-hidden="true">GoHighLevel</span><span aria-hidden="true">n8n</span><span aria-hidden="true">Zapier</span><span aria-hidden="true">Make</span><span aria-hidden="true">ClickFunnels</span><span aria-hidden="true">Kajabi</span><span aria-hidden="true">Meta Ads</span><span aria-hidden="true">Google Ads</span><span aria-hidden="true">Shopify</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">Twilio / A2P</span><span aria-hidden="true">Stripe</span>
 </div></div>
 
 <section aria-label="Results"><div class="wrap">
@@ -285,31 +330,71 @@ dialog img{max-height:88vh;border-radius:12px}
 </div></section>
 
 <section id="services"><div class="wrap">
-  <div class="head reveal"><div class="kicker">What I do</div><h2>Everything between the ad click and the sale</h2><p class="lead">Ads, landing pages, CRM, follow-up and booking only make money when they work together. I build and connect all of it.</p></div>
-  <div class="bento">
-    <div class="card feature span3 reveal">
-      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7"/></svg></div>
-      <h3>GoHighLevel builds</h3><p>Complete sub-account setups your team can actually run: pipelines, calendars, forms, workflows, memberships and courses.</p>
-      <ul><li>Pipelines</li><li>Calendars</li><li>Workflows</li><li>Memberships</li><li>Conversation AI</li></ul>
-    </div>
-    <div class="card blue span3 reveal">
-      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 7.5l3.5 8.5M17 7.5L13.5 16M7.5 6h9"/></svg></div>
-      <h3>Workflow automation</h3><p>n8n, Zapier and Make automations that move leads between forms, sheets, CRMs and inboxes, and cut out hours of copy-paste.</p>
-      <ul><li>n8n</li><li>Zapier</li><li>Make</li><li>Webhooks & APIs</li></ul>
-    </div>
-    <div class="card span2 reveal">
-      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg></div>
-      <h3>Sales funnels</h3><p>Lead magnet, appointment, webinar and VSL funnels, tested on mobile before launch.</p>
-    </div>
-    <div class="card blue span2 reveal">
-      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-      <h3>AI follow-up & booking</h3><p>Bots that reply to new leads in seconds, book the call and send SMS and email reminders.</p>
-    </div>
-    <div class="card amber span2 reveal">
-      <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
-      <h3>Meta & Google Ads</h3><p>Campaigns plus Pixel, Conversions API and UTM tracking, so you know what each sale costs.</p>
-    </div>
+  <div class="head reveal"><div class="kicker">What's slowing you down?</div><h2>Pick the problem. I build the system that fixes it.</h2><p class="lead">Each one runs on its own every day, and they all connect to your CRM so nothing gets lost between them.</p></div>
+  <div class="probs">
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><span class="q">Not enough leads?</span><h3>Lead-finding system</h3><p>Finds and collects the right prospects for you, then sorts them so you call the best ones first.</p></div>
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.2L4 17.2z"/><path d="M8 9h8M8 12h5"/></svg></div><span class="q">Leads going cold?</span><h3>Automatic follow-up</h3><p>Follow-up by text and email, timed for each lead, without you having to remember.</p></div>
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 12h.01M15 12h.01M9 16h6"/></svg></div><span class="q">Too many messages?</span><h3>AI chat agent</h3><p>An AI agent that chats with customers, answers their questions and hands hot leads to you.</p></div>
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></div><span class="q">Missing calls on the job?</span><h3>Missed-call text back</h3><p>An instant text goes out the moment you miss a call, before they ring someone else.</p></div>
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div><span class="q">Too much back and forth to book?</span><h3>Self-booking + reminders</h3><p>Customers pick a time that suits them, and reminders go out so they actually show up.</p></div>
+    <div class="prob reveal"><div class="ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg></div><span class="q">Happy customers, but few reviews?</span><h3>Review requests</h3><p>Each customer gets a simple link after the job, so leaving a review takes ten seconds.</p></div>
   </div>
+</div></section>
+
+<section id="systems"><div class="wrap">
+  <div class="head reveal"><div class="kicker">Systems I've already built</div><h2>Real systems, built for real clients</h2><p class="lead">Not demos. Both were built for real recruiting work, and I keep improving them, because a good system should keep getting better.</p></div>
+
+  <article class="sys reveal">
+    <div class="sys-copy">
+      <span class="tag auto">AI recruiting · Talent finding</span>
+      <h3>Talent Scanner: finds specialist tech candidates for a recruiting team</h3>
+      <p>A recruiting team needed hard-to-find Data Protection AI engineers. My first version was called a basic prototype, so I went back and built a deeper one. It now searches, cleans, checks locations, ranks every person and hands over a verified shortlist, with campaigns covering Nigeria, India and Bangladesh.</p>
+      <ul class="sys-points">
+        <li>Change the role or country in one settings file, no code changes</li>
+        <li>Finds each person's real profile link (94% found), merges duplicates</li>
+        <li>Ranks into Open to Work, strong match and review, then a human checks the top list</li>
+        <li>Delivers an Excel tracker, a search dashboard and a daily report</li>
+      </ul>
+      <ul class="chips"><li>Python</li><li>Google search API</li><li>Excel tracker</li><li>Dashboard</li><li>Google Drive</li><li>Telegram</li></ul>
+    </div>
+    <div class="sys-visual" aria-label="Talent Scanner results, Nigeria run">
+      <div class="win"><div class="win-bar"><i></i><i></i><i></i><span>Talent Scanner · Nigeria run</span></div>
+        <div class="flow" aria-hidden="true"><span>Settings</span><span>Search</span><span>Save</span><span>Clean</span><span>Real links</span><span>Filter</span><span>Rank</span><span class="hot">Human check</span></div>
+        <div class="funnel">
+          <div style="--w:100%"><b>443</b><span>search results</span></div>
+          <div style="--w:74%"><b>251</b><span>unique people</span></div>
+          <div style="--w:46%"><b>33</b><span>top people checked by hand</span></div>
+          <div class="win-row" style="--w:34%"><b>27</b><span>verified shortlist</span></div>
+        </div>
+        <div class="mini">
+          <div><b>94%</b><span>real profile links</span></div>
+          <div><b>438</b><span>people found in India run</span></div>
+          <div><b>3</b><span>country campaigns</span></div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="sys flip reveal">
+    <div class="sys-copy">
+      <span class="tag">AI agent · Recruiting</span>
+      <h3>Jordan: an AI recruiting assistant that talks to candidates</h3>
+      <p>Built for a US recruiting agency. Jordan reaches out to candidates and keeps the conversation going by email, text and phone: answering questions, checking interest and getting the next step booked. I'm still improving it every week.</p>
+      <ul class="chips"><li>AI agent</li><li>Email</li><li>SMS</li><li>Voice calls</li><li>CRM sync</li></ul>
+    </div>
+    <div class="sys-visual" aria-label="Example of how Jordan talks to a candidate">
+      <div class="win chat"><div class="win-bar"><i></i><i></i><i></i><span>Jordan · AI recruiting assistant</span></div>
+        <div class="chans" aria-hidden="true"><span class="on">✉ Email</span><span>💬 Text</span><span>📞 Phone</span></div>
+        <div class="msg them">Hi, I saw the cloud security role. Is it remote?</div>
+        <div class="msg me"><small>Jordan</small>Yes, it's fully remote. You'd work with the US team on data protection projects. Would you like a quick call with the recruiter?</div>
+        <div class="msg them">Sure, Thursday works.</div>
+        <div class="msg me"><small>Jordan</small>Booked for Thursday at 3 PM. I've sent the details by email and I'll text you a reminder.</div>
+        <p class="note">Example conversation. Real candidate details are kept private.</p>
+      </div>
+    </div>
+  </article>
+
+  <div class="keep reveal"><p><strong>AI keeps changing. I keep building,</strong> so you don't have to keep up.</p><a class="btn" href="#audit">Tell me the job you're tired of doing →</a></div>
 </div></section>
 
 <section id="process"><div class="wrap">
@@ -373,8 +458,8 @@ dialog img{max-height:88vh;border-radius:12px}
   <figure class="about-img reveal" style="margin:0"><img src="img/photo.jpg" alt="Aduralere Oladimeji" loading="lazy"><figcaption>📍 Ondo State, Nigeria · working worldwide</figcaption></figure>
   <div class="reveal">
     <div class="kicker">About me</div>
-    <h2>Hi, I'm Aduralere</h2>
-    <p class="lead">I'm the founder of <strong style="color:var(--text)">Byteaura Digital Solution</strong>, an all-in-one digital studio for funnels, CRM and automation. I have a Computer Science degree and 4 years of remote work with businesses in the US, Europe and Africa.</p>
+    <h2>Hi, I'm Aduralere. Call me Adura.</h2>
+    <p class="lead">I'm the founder of <strong style="color:var(--text)">Byteaura Digital Solution</strong>, where I build AI systems, AI agents and automations for busy business owners and agencies. I have a Computer Science degree and 4 years of remote work with businesses in the US, Europe and Africa.</p>
     <p class="lead" style="margin-top:14px">I own projects end to end: I research your offer, build the funnel and workflows, test every link and form, and document it all so your team can run it without me.</p>
     <div class="facts">
       <div><small>Education</small><strong>BSc Computer Science, Adekunle Ajasin University</strong></div>
@@ -389,8 +474,8 @@ dialog img{max-height:88vh;border-radius:12px}
   <div class="audit-box reveal"><div class="audit">
     <div>
       <div class="kicker">Free audit</div>
-      <h2>Find out where your funnel is <span class="grad-text">leaking leads</span></h2>
-      <p class="lead">Tell me about your business. I'll review your funnel, CRM and follow-up and send you a personal video with what to fix first.</p>
+      <h2>Tell me the one job you're <span class="grad-text">tired of doing by hand</span></h2>
+      <p class="lead">Tell me about your business and the work that eats your time. I'll review your leads, follow-up and tools, and send you a personal video showing which system to build first.</p>
       <ul class="checks">
         <li><span><strong>Funnel & landing page review:</strong> speed, mobile, copy and conversion blockers</span></li>
         <li><span><strong>CRM & follow-up check:</strong> how fast leads get a reply and what falls through</span></li>
